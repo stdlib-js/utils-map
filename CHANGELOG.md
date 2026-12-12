@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-21)
+## Unreleased (2026-12-12)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`7df499a`](https://github.com/stdlib-js/stdlib/commit/7df499a5ef42c671e5e46e314ac3c89b9d2bb4de) - use `ArrayCallback` for the `assign` thisArg type [(#12395)](https://github.com/stdlib-js/stdlib/pull/12395)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`7df499a`](https://github.com/stdlib-js/stdlib/commit/7df499a5ef42c671e5e46e314ac3c89b9d2bb4de) - **fix:** use `ArrayCallback` for the `assign` thisArg type [(#12395)](https://github.com/stdlib-js/stdlib/pull/12395) _(by Philipp Burckhardt)_
 -   [`a11d11e`](https://github.com/stdlib-js/stdlib/commit/a11d11e3f1fa65b7ccebccb76884c8123f8a1ed0) - **docs:** improve doctests for complex number typed arrays in `utils` [(#12028)](https://github.com/stdlib-js/stdlib/pull/12028) _(by Karan Anand)_
 -   [`19216fd`](https://github.com/stdlib-js/stdlib/commit/19216fd118234a4dd38792e9e1d8f982617a5795) - **bench:** refactor to use string interpolation in `utils` [(#11409)](https://github.com/stdlib-js/stdlib/pull/11409) _(by Karan Anand, Athan Reines)_
 
@@ -25,10 +36,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
+-   Philipp Burckhardt
 
 </section>
 
